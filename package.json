@@ -1,0 +1,19 @@
+{
+  "name": "bustrack",
+  "version": "1.0.0",
+  "description": "Offline-ready, zero-hardware live bus tracking web app for small-town India",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "bustrack",
+    "transit",
+    "india",
+    "offline",
+    "hackathon",
+    "geolocation",
+    "web-speech-api"
+  ],
+  "license": "MIT"
+}
