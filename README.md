@@ -1,67 +1,58 @@
-# BusTrack — Live Bus Tracking for Small-Town India
+# BusTrack — The Next Generation of Small-Town Mobility
 
-**BusTrack** is an offline-ready, zero-hardware, single-file web application designed to solve a real unserved commuter problem across small towns and tier-2/3 corridors in India: **passengers have no live visibility into when inter-city or local buses will arrive.**
+**BusTrack** combines a cinematic, interactive transportation product showcase (`index.html`) with a standalone, offline-ready bus-tracking web application (`app.html`) built for small-town India corridors.
 
-Built as a 100% self-contained `index.html` with zero external libraries, fonts, or image dependencies, BusTrack works reliably even on low-connectivity devices or directly from local storage (`file://`).
+- **Live Website:** https://prateek584.github.io/bustrack/
+- **Standalone App:** https://prateek584.github.io/bustrack/app.html
+
+---
+
+## Architecture
+
+```text
+bustrack/
+├── index.html          # Public BusTrack product showcase (cinematic hero, live route command map, demos)
+├── app.html            # Complete standalone offline-ready BusTrack application (zero external dependencies)
+├── css/
+│   └── landing.css     # Midnight-graphite & electric-lime design system
+├── js/
+│   └── landing.js      # Interactive demos, SVG telemetry, Web Speech API, GSAP + native observer fallback
+├── README.md           # Project overview and usage guide
+├── DEMO_SCRIPT.md      # 2-minute live hackathon demo script
+└── package.json        # Optional local dev server script (`npm start`)
+```
 
 ---
 
 ## Key Features
 
-### 1. Role-Based Login & Offline Session
-- **Two Role Cards**: **Passenger** and **Conductor / Driver**.
-- **Demo OTP Auth + Guest Mode**: Prefilled demo credentials for instant testing, plus **Continue as Guest** for frictionless passenger access.
-- **Persistent Local Session**: Stored in `localStorage` with a persistent header badge and **Logout / Switch Role** control.
-- **Strict Role Separation**:
-  - **Passenger login** opens the live tracking view only.
-  - **Conductor login** opens the conductor trip console first.
+### Public Product Website (`index.html`)
+- **Cinematic Hero & Custom Vector Coach**: Interactive particle canvas, glowing SVG route spline, and 3D-inspired BusTrack coach illustration.
+- **Problem Storytelling (`Every Minute Matters`)**: Interactive 4-chapter visual narrative from highway wait uncertainty to BusTrack visibility.
+- **Interactive Live Route Control System**: Switch across all 3 Punjab corridors (`Jalandhar – Phagwara`, `Phagwara – Ludhiana`, `Jalandhar – Nakodar`), click stops on the SVG map, and toggle Traffic Simulation.
+- **Passenger Leave-Home Planner Preview**: Adjust boarding stop, walk time slider, and corridor congestion in real time.
+- **Conductor Mobility Console Preview**: Start/pause demo trip, SVG speedometer gauge, seat occupancy counter, and Web Speech API next-stop announcements.
+- **Zero-Hardware Architecture & Bilingual Showcase**: Animated data-flow diagram and English / Hindi (`EN / हिंदी`) support across the site.
 
-### 2. Passenger Live Tracking View
-- **Animated SVG Route Map**: Interactive curved corridor map with named stops, distance markers, completed vs. upcoming route highlights, and a real-time moving bus marker.
-- **Stop-Wise ETA Countdown**: Real-time minute countdown and estimated arrival clock time for every stop.
-- **"Leave Home in X Minutes" Smart Planner**: Pick your boarding stop (via dropdown or tapping directly on the map) and your walking time to get actionable guidance (*"Leave home in 8 min"* or *"Leave NOW!"*).
-- **Stop-Reached Toasts**: Real-time toast alerts as the bus reaches each stop.
-
-### 3. Conductor / Driver Console
-- **One-Tap Start Trip**: Uses `navigator.geolocation.watchPosition` when available, with an automatic **Simulated GPS Fallback** so live demos and stationary testing never stall.
-- **Live Speed & Route Progress**: Real-time speed readout (`km/h`) and route completion bar.
-- **Live Passenger Counter**: `+` / `−` boarding controls with 45-seat occupancy indicator.
-- **Next-Stop Voice Announcements**: Built-in **Web Speech API** (`speechSynthesis`) speaking announcements in **English (`en-IN`)** or **Hindi (`hi-IN`)**, manually or automatically on stop arrival.
-
-### 4. Three Real-World Punjab Corridors
-1. **Jalandhar – Phagwara** (`22.0 km`, 6 stops including Rama Mandi, PAP Chowk, Chaheru/LPU Gate, Chiheru Bridge)
-2. **Phagwara – Ludhiana** (`38.0 km`, 6 stops including Goraya, Phillaur, Sutlej Toll/Ladhowal, Jalandhar Bypass)
-3. **Jalandhar – Nakodar** (`25.0 km`, 6 stops including Nakodar Chowk, Khurla Kingra, Lambra, Kang Sabu)
-
-### 5. Traffic Simulation & Bilingual UI
-- **Traffic Simulation Toggle**: Simulates heavy corridor congestion, slowing bus speed realistically and recalculating all stop ETAs and leave-home timings immediately.
-- **Hindi / English Toggle (`EN / हिंदी`)**: Translates 100% of labels across the login screen, route/stop names, ETAs, conductor console, toasts, and voice announcements.
-- **Accessibility & Polish**: Glassmorphism UI, animated gradient backdrop, mobile-responsive layout, and `prefers-reduced-motion` support.
-
----
-
-## Running Offline
-
-No build step, server, or internet connection required:
-
-1. Open `index.html` directly in any modern browser (Chrome, Edge, Safari, Firefox).
-2. Or serve locally if preferred:
-   ```bash
-   npx serve .
-   ```
+### Standalone Offline Application (`app.html`)
+- **100% Self-Contained**: Zero external libraries, fonts, or image dependencies—works offline directly via `file://`.
+- **Role-Based Auth (`localStorage`)**: Passenger (with **Continue as Guest**) and Conductor/Driver demo OTP login flows.
+- **Passenger View**: Animated SVG route map, stop-wise ETA countdowns, smart leave-home planner, and stop-reached toast alerts.
+- **Conductor Mode**: `navigator.geolocation.watchPosition` with automatic simulated fallback, live speed, seat occupancy counter, and Hindi/English voice announcements.
 
 ---
 
 ## Honest Simulation & Telemetry Disclosure
 
-- BusTrack is a hackathon prototype with **no external backend**.
-- When device GPS is unavailable, denied, or stationary (e.g., during an indoor demo), bus movement, speed, and traffic delays use a **clearly labelled simulated telemetry feed** (`Simulated Feed` / `GPS: Simulated Fallback`).
-- To keep live demonstrations fast and inspectable within 2 minutes, bus progress along the route advances at a demo time scale while stop-wise ETAs are computed directly from remaining distance and current speed (`km / speed`).
+- BusTrack is a prototype with **no production backend or connected fleet network**.
+- Device GPS is read locally via the browser Geolocation API when permitted; when stationary, denied, or in demo mode, simulated telemetry powers movement and traffic calculations and is clearly labelled in the UI.
 
 ---
 
-## Files
+## Running Locally
 
-- `index.html` — Complete self-contained application (HTML + CSS + SVG + JavaScript)
-- `README.md` — Project overview and usage guide
-- `DEMO_SCRIPT.md` — 2-minute hackathon live demo script
+Open `index.html` (or `app.html` directly for offline mode) in any modern browser, or serve locally:
+
+```bash
+npx serve .
+```
