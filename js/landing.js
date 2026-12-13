@@ -18,12 +18,12 @@
         hi: 'जालंधर और फगवाड़ा को जोड़ने वाला व्यस्त NH-44 छात्र और दैनिक यात्री रूट।'
       },
       stops: [
-        { id: 'jp1', km: 0.0,  x: 78,  y: 250, name: { en: 'Jalandhar Bus Stand', hi: 'जालंधर बस स्टैंड' } },
-        { id: 'jp2', km: 4.5,  x: 195, y: 165, name: { en: 'Rama Mandi Chowk', hi: 'रामा मंडी चौक' } },
-        { id: 'jp3', km: 7.8,  x: 315, y: 215, name: { en: 'PAP Chowk / Haveli', hi: 'पीएपी चौक / हवेली' } },
-        { id: 'jp4', km: 13.2, x: 450, y: 120, name: { en: 'Chaheru (LPU Gate)', hi: 'चहेरू (एलपीयू गेट)' } },
-        { id: 'jp5', km: 16.8, x: 565, y: 195, name: { en: 'Chiheru Bridge', hi: 'चिहेरू पुल' } },
-        { id: 'jp6', km: 22.0, x: 682, y: 135, name: { en: 'Phagwara Bus Stand', hi: 'फगवाड़ा बस स्टैंड' } }
+        { id: 'jp1', km: 0.0,  x: 78,  y: 250, lat: 31.3157, lng: 75.5939, name: { en: 'Jalandhar Bus Stand', hi: 'जालंधर बस स्टैंड' } },
+        { id: 'jp2', km: 4.5,  x: 195, y: 165, lat: 31.3110, lng: 75.6350, name: { en: 'Rama Mandi Chowk', hi: 'रामा मंडी चौक' } },
+        { id: 'jp3', km: 7.8,  x: 315, y: 215, lat: 31.2915, lng: 75.6615, name: { en: 'PAP Chowk / Haveli', hi: 'पीएपी चौक / हवेली' } },
+        { id: 'jp4', km: 13.2, x: 450, y: 120, lat: 31.2554, lng: 75.7058, name: { en: 'Chaheru (LPU Gate)', hi: 'चहेरू (एलपीयू गेट)' } },
+        { id: 'jp5', km: 16.8, x: 565, y: 195, lat: 31.2380, lng: 75.7360, name: { en: 'Chiheru Bridge', hi: 'चिहेरू पुल' } },
+        { id: 'jp6', km: 22.0, x: 682, y: 135, lat: 31.2149, lng: 75.7708, name: { en: 'Phagwara Bus Stand', hi: 'फगवाड़ा बस स्टैंड' } }
       ]
     },
     {
@@ -37,12 +37,12 @@
         hi: 'गोराया, फिल्लौर, सतलुज टोल और लुधियाना आईएसबीटी को जोड़ने वाला इंटर-सिटी हाईवे रूट।'
       },
       stops: [
-        { id: 'pl1', km: 0.0,  x: 72,  y: 115, name: { en: 'Phagwara Bus Stand', hi: 'फगवाड़ा बस स्टैंड' } },
-        { id: 'pl2', km: 11.5, x: 205, y: 210, name: { en: 'Goraya Market', hi: 'गोराया मार्केट' } },
-        { id: 'pl3', km: 21.0, x: 345, y: 155, name: { en: 'Phillaur Bus Stand', hi: 'फिल्लौर बस स्टैंड' } },
-        { id: 'pl4', km: 26.5, x: 465, y: 245, name: { en: 'Sutlej Toll / Ladhowal', hi: 'सतलुज टोल / लाडोवाल' } },
-        { id: 'pl5', km: 33.0, x: 585, y: 165, name: { en: 'Jalandhar Bypass', hi: 'जालंधर बाईपास' } },
-        { id: 'pl6', km: 38.0, x: 690, y: 225, name: { en: 'Ludhiana ISBT', hi: 'लुधियाना आईएसबीटी' } }
+        { id: 'pl1', km: 0.0,  x: 72,  y: 115, lat: 31.2149, lng: 75.7708, name: { en: 'Phagwara Bus Stand', hi: 'फगवाड़ा बस स्टैंड' } },
+        { id: 'pl2', km: 11.5, x: 205, y: 210, lat: 31.1208, lng: 75.7787, name: { en: 'Goraya Market', hi: 'गोराया मार्केट' } },
+        { id: 'pl3', km: 21.0, x: 345, y: 155, lat: 31.0163, lng: 75.7882, name: { en: 'Phillaur Bus Stand', hi: 'फिल्लौर बस स्टैंड' } },
+        { id: 'pl4', km: 26.5, x: 465, y: 245, lat: 30.9850, lng: 75.7980, name: { en: 'Sutlej Toll / Ladhowal', hi: 'सतलुज टोल / लाडोवाल' } },
+        { id: 'pl5', km: 33.0, x: 585, y: 165, lat: 30.9410, lng: 75.8290, name: { en: 'Jalandhar Bypass', hi: 'जालंधर बाईपास' } },
+        { id: 'pl6', km: 38.0, x: 690, y: 225, lat: 30.9090, lng: 75.8516, name: { en: 'Ludhiana ISBT', hi: 'लुधियाना आईएसबीटी' } }
       ]
     },
     {
@@ -56,12 +56,12 @@
         hi: 'नकोदर चौक, खुरला किंगरा, लांबड़ा और कंग साबू को जोड़ने वाला क्षेत्रीय बस कॉरिडोर।'
       },
       stops: [
-        { id: 'jn1', km: 0.0,  x: 84,  y: 130, name: { en: 'Jalandhar Bus Stand', hi: 'जालंधर बस स्टैंड' } },
-        { id: 'jn2', km: 2.5,  x: 192, y: 185, name: { en: 'Nakodar Chowk', hi: 'नकोदर चौक' } },
-        { id: 'jn3', km: 7.0,  x: 315, y: 125, name: { en: 'Khurla Kingra', hi: 'खुरला किंगरा' } },
-        { id: 'jn4', km: 12.0, x: 438, y: 225, name: { en: 'Lambra Bazaar', hi: 'लांबड़ा बाज़ार' } },
-        { id: 'jn5', km: 18.5, x: 562, y: 158, name: { en: 'Kang Sabu', hi: 'कंग साबू' } },
-        { id: 'jn6', km: 25.0, x: 678, y: 255, name: { en: 'Nakodar Bus Stand', hi: 'नकोदर बस स्टैंड' } }
+        { id: 'jn1', km: 0.0,  x: 84,  y: 130, lat: 31.3157, lng: 75.5939, name: { en: 'Jalandhar Bus Stand', hi: 'जालंधर बस स्टैंड' } },
+        { id: 'jn2', km: 2.5,  x: 192, y: 185, lat: 31.3195, lng: 75.5740, name: { en: 'Nakodar Chowk', hi: 'नकोदर चौक' } },
+        { id: 'jn3', km: 7.0,  x: 315, y: 125, lat: 31.2880, lng: 75.5520, name: { en: 'Khurla Kingra', hi: 'खुरला किंगरा' } },
+        { id: 'jn4', km: 12.0, x: 438, y: 225, lat: 31.2686, lng: 75.5280, name: { en: 'Lambra Bazaar', hi: 'लांबड़ा बाज़ार' } },
+        { id: 'jn5', km: 18.5, x: 562, y: 158, lat: 31.2020, lng: 75.5050, name: { en: 'Kang Sabu', hi: 'कंग साबू' } },
+        { id: 'jn6', km: 25.0, x: 678, y: 255, lat: 31.1270, lng: 75.4818, name: { en: 'Nakodar Bus Stand', hi: 'नकोदर बस स्टैंड' } }
       ]
     }
   ];
@@ -159,7 +159,12 @@
       ctaLead: 'Explore a smarter way to experience everyday bus travel.',
       ctaLaunch: 'LAUNCH BUS TRACK',
       ctaGithub: 'EXPLORE THE PROJECT ON GITHUB',
-      footerDesc: 'Zero-hardware, bilingual bus tracking prototype built for small-town India corridors.'
+      footerDesc: 'Zero-hardware, bilingual bus tracking prototype built for small-town India corridors.',
+      modeSvgBtn: 'SVG Telemetry',
+      modeGmapBtn: 'Google Maps',
+      gmapPin: 'Live Pin',
+      gmapRoute: 'Full Route',
+      detectGpsLanding: '📍 USE MY LOCATION (GPS)'
     },
     hi: {
       preloaderMeta: 'टेलीमेट्री शुरू हो रही है · पंजाब रूट्स',
@@ -250,7 +255,12 @@
       ctaLead: 'रोज़ाना की बस यात्रा का ज़्यादा स्मार्ट अनुभव देखें।',
       ctaLaunch: 'BUS TRACK लॉन्च करें',
       ctaGithub: 'GITHUB पर प्रोजेक्ट देखें',
-      footerDesc: 'छोटे शहरों के लिए बिना अतिरिक्त हार्डवेयर का द्विभाषी बस ट्रैकिंग प्रोटोटाइप।'
+      footerDesc: 'छोटे शहरों के लिए बिना अतिरिक्त हार्डवेयर का द्विभाषी बस ट्रैकिंग प्रोटोटाइप।',
+      modeSvgBtn: 'SVG मैप',
+      modeGmapBtn: 'Google Maps',
+      gmapPin: 'लाइव पिन',
+      gmapRoute: 'पूरा रूट',
+      detectGpsLanding: '📍 मेरी लोकेशन लें (GPS)'
     }
   };
 
@@ -266,7 +276,10 @@
     heavyTraffic: false,
     demoRunning: true,
     paxCount: 22,
-    storyIdx: 0
+    storyIdx: 0,
+    cmdMapMode: 'svg', // 'svg' | 'gmap'
+    cmdGmapFocus: 'pin', // 'pin' | 'route'
+    lastCmdGmapUrl: ''
   };
 
   const $ = (id) => document.getElementById(id);
@@ -293,6 +306,57 @@
     if (diff <= 0.05) return 0;
     const spd = Math.max(12, state.heavyTraffic ? Math.round(route.baseSpeedKmh * 0.46) : route.baseSpeedKmh);
     return (diff / spd) * 60;
+  }
+
+  function haversineKm(lat1, lng1, lat2, lng2) {
+    const R = 6371;
+    const dLat = (lat2 - lat1) * Math.PI / 180;
+    const dLng = (lng2 - lng1) * Math.PI / 180;
+    const a = Math.sin(dLat / 2) ** 2 +
+      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function getBusLatLng(route) {
+    const stops = route.stops;
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i];
+      const b = stops[i + 1];
+      if (state.progressKm <= b.km) {
+        const seg = Math.max(0.01, b.km - a.km);
+        const tSeg = Math.max(0, Math.min(1, (state.progressKm - a.km) / seg));
+        return { lat: a.lat + (b.lat - a.lat) * tSeg, lng: a.lng + (b.lng - a.lng) * tSeg };
+      }
+    }
+    const last = stops[stops.length - 1];
+    return { lat: last.lat, lng: last.lng };
+  }
+
+  function syncCmdGoogleMaps(force = false) {
+    const route = getRoute();
+    const isGmap = state.cmdMapMode === 'gmap';
+    $('cmdModeSvg').classList.toggle('active', !isGmap);
+    $('cmdModeGmap').classList.toggle('active', isGmap);
+    $('cmdRouteSvg').classList.toggle('hidden', isGmap);
+    $('cmdGmapPanel').classList.toggle('hidden', !isGmap);
+
+    const busPos = getBusLatLng(route);
+    $('cmdGpsCoords').textContent = `${busPos.lat.toFixed(4)}° N, ${busPos.lng.toFixed(4)}° E`;
+
+    const origin = `${route.stops[0].lat},${route.stops[0].lng}`;
+    const dest = `${route.stops[route.stops.length - 1].lat},${route.stops[route.stops.length - 1].lng}`;
+    const waypoints = route.stops.slice(1, -1).map(s => `${s.lat},${s.lng}`).join('|');
+    $('cmdGmapExt').href = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(dest)}&waypoints=${encodeURIComponent(waypoints)}&travelmode=driving`;
+
+    if (isGmap && navigator.onLine !== false) {
+      const url = state.cmdGmapFocus === 'route'
+        ? `https://maps.google.com/maps?saddr=${origin}&daddr=${dest}&output=embed`
+        : `https://maps.google.com/maps?q=${busPos.lat.toFixed(4)},${busPos.lng.toFixed(4)}&z=13&output=embed`;
+      if (force || url !== state.lastCmdGmapUrl) {
+        state.lastCmdGmapUrl = url;
+        $('cmdGmapIframe').src = url;
+      }
+    }
   }
 
   /* =========================================================================
@@ -437,6 +501,7 @@
     renderCmdRouteSvg();
     renderPaxStopSelect();
     updateLiveTelemetry();
+    syncCmdGoogleMaps(true);
   }
 
   function renderCmdRouteSvg() {
@@ -552,6 +617,7 @@
     $('cmdSpeed').textContent = `${speed} km/h`;
     $('cmdProgress').textContent = `${pct}%`;
     $('cmdRemaining').textContent = `${remKm.toFixed(1)} km`;
+    syncCmdGoogleMaps(false);
 
     // Traffic Buttons Sync
     $('cmdTrafficBtn').classList.toggle('active', state.heavyTraffic);
@@ -955,6 +1021,54 @@
     const track = $('corridorsTrack');
     $('trackPrevBtn').addEventListener('click', () => track.scrollBy({ left: -520, behavior: 'smooth' }));
     $('trackNextBtn').addEventListener('click', () => track.scrollBy({ left: 520, behavior: 'smooth' }));
+
+    // Google Maps Toggle & GPS Nearest Stop Finder
+    $('cmdModeSvg').addEventListener('click', () => {
+      state.cmdMapMode = 'svg';
+      syncCmdGoogleMaps(false);
+    });
+    $('cmdModeGmap').addEventListener('click', () => {
+      state.cmdMapMode = 'gmap';
+      syncCmdGoogleMaps(true);
+    });
+    $('cmdGmapPinBtn').addEventListener('click', () => {
+      state.cmdGmapFocus = 'pin';
+      syncCmdGoogleMaps(true);
+    });
+    $('cmdGmapDirBtn').addEventListener('click', () => {
+      state.cmdGmapFocus = 'route';
+      syncCmdGoogleMaps(true);
+    });
+    $('landingDetectGpsBtn').addEventListener('click', () => {
+      if (!('geolocation' in navigator)) {
+        $('landingGpsStatus').textContent = state.lang === 'hi' ? 'GPS उपलब्ध नहीं' : 'GPS unavailable';
+        return;
+      }
+      $('landingGpsStatus').textContent = state.lang === 'hi' ? 'लोकेशन ली जा रही है...' : 'Locating...';
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const { latitude, longitude } = pos.coords;
+          const route = getRoute();
+          let bestIdx = 0;
+          let minD = Infinity;
+          route.stops.forEach((s, i) => {
+            const d = haversineKm(latitude, longitude, s.lat, s.lng);
+            if (d < minD) { minD = d; bestIdx = i; }
+          });
+          if (minD <= 30) {
+            state.selectedStopIdx = bestIdx;
+            $('paxStopSelect').value = String(bestIdx);
+            updateLiveTelemetry();
+          }
+          const stopName = route.stops[bestIdx].name[state.lang];
+          $('landingGpsStatus').textContent = `${latitude.toFixed(4)}, ${longitude.toFixed(4)} · ${stopName} (${minD.toFixed(1)} km)`;
+        },
+        () => {
+          $('landingGpsStatus').textContent = state.lang === 'hi' ? 'GPS अनुमति अस्वीकृत' : 'Location permission denied';
+        },
+        { enableHighAccuracy: true, timeout: 7000, maximumAge: 10000 }
+      );
+    });
   }
 
   /* =========================================================================

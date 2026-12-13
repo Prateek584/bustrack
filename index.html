@@ -333,10 +333,26 @@
           <div class="command-map-frame">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
               <span class="mono" style="font-size:0.78rem;color:var(--text-muted);" id="cmdBusCode">UNIT: PB-08-BT-402</span>
-              <span class="mono" style="font-size:0.74rem;color:var(--lime);" data-i18n="mapClickHint">Click any stop pin to inspect ETA</span>
+              <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                <div class="map-switch-pill" role="group" aria-label="Route Map Mode">
+                  <button type="button" class="map-switch-btn active" id="cmdModeSvg" data-i18n="modeSvgBtn">SVG Telemetry</button>
+                  <button type="button" class="map-switch-btn" id="cmdModeGmap" data-i18n="modeGmapBtn">Google Maps</button>
+                </div>
+                <a id="cmdGmapExt" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:0.72rem;color:var(--cyan);">Maps ↗</a>
+              </div>
             </div>
 
             <svg id="cmdRouteSvg" viewBox="0 0 760 360" style="width:100%;height:auto;display:block;" role="img" aria-label="Interactive animated corridor route map"></svg>
+            <div id="cmdGmapPanel" class="gmap-panel hidden">
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:rgba(12,16,22,0.9);border-bottom:1px solid var(--border-subtle);font-size:0.74rem;">
+                <span class="mono" style="color:var(--lime);" id="cmdGpsCoords">31.3157° N, 75.5939° E</span>
+                <div style="display:flex;gap:8px;">
+                  <button type="button" class="mono" style="color:var(--text-main);" id="cmdGmapPinBtn" data-i18n="gmapPin">Live Pin</button>
+                  <button type="button" class="mono" style="color:var(--cyan);" id="cmdGmapDirBtn" data-i18n="gmapRoute">Full Route</button>
+                </div>
+              </div>
+              <iframe id="cmdGmapIframe" title="BusTrack Google Maps Route" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
 
             <div class="command-hud">
               <div class="hud-box">
@@ -416,6 +432,11 @@
             <span data-i18n="simulateTrafficBtn">Simulate Heavy Corridor Traffic</span>
             <span class="mono" id="paxTrafficBadge">OFF</span>
           </button>
+
+          <div style="margin-top:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="btn-outline-xl" style="padding:9px 15px;font-size:0.78rem;" id="landingDetectGpsBtn" data-i18n="detectGpsLanding">📍 USE MY LOCATION (GPS)</button>
+            <span class="mono" style="font-size:0.74rem;color:var(--cyan);" id="landingGpsStatus"></span>
+          </div>
         </div>
       </div>
 
