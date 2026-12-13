@@ -1266,7 +1266,7 @@
     </main>
 
     <!-- SCREEN 2: ACTIVE ROLE WORKSPACE -->
-    <main id="workspaceScreen" class="hidden view-animate">
+    <section id="workspaceScreen" class="hidden view-animate" aria-label="Active Workspace">
       <!-- Shared Route & Traffic Bar -->
       <section class="route-bar glass">
         <div class="route-tabs" id="routeTabs" role="tablist" aria-label="Bus Routes"></div>
@@ -1449,7 +1449,7 @@
           </div>
         </div>
       </section>
-    </main>
+    </section>
 
     <footer class="disclaimer-bar" id="footerDisclaimer">
       Demo Notice: Bus locations, speeds, and traffic delays shown here use simulated telemetry when device GPS is stationary or unavailable.
@@ -2150,6 +2150,7 @@
         $('footerDisclaimer').textContent = t('footerDisclaimer');
 
         updateLoginFormRoleUI();
+        renderScreenVisibility();
         renderRouteTabs();
         renderStaticMapStructure();
         renderBoardingDropdown();

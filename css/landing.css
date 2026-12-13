@@ -231,6 +231,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   font-weight: 800;
   letter-spacing: 0.06em;
   font-size: 1.12rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-brand-dot {
@@ -244,16 +246,18 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  flex-wrap: nowrap;
 }
 
 .nav-link {
   position: relative;
-  padding: 7px 12px;
+  padding: 7px 11px;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--text-muted);
   border-radius: 999px;
+  white-space: nowrap;
   transition: color 220ms ease, background 220ms ease;
 }
 
@@ -281,6 +285,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .lang-pill {
@@ -317,6 +322,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   font-weight: 800;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: transform 240ms var(--ease-expo), box-shadow 240ms ease;
 }
 
@@ -1371,7 +1378,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   }
 }
 
-@media (max-width: 820px) {
+@media (max-width: 960px) {
   .nav-links, .nav-actions .btn-launch {
     display: none;
   }

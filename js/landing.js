@@ -347,7 +347,7 @@
       'CHAPTER 01 / THE WAIT',
       'CHAPTER 02 / UNCERTAINTY',
       'CHAPTER 03 / BLIND TIMING',
-      'CHAPTER 04 / BUST RACK VISIBILITY'
+      'CHAPTER 04 / BUSTRACK VISIBILITY'
     ];
 
     $('storyStageLabel').textContent = labels[idx];
